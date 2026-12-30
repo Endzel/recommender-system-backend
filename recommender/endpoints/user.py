@@ -42,7 +42,7 @@ class User(mixins.RetrieveModelMixin,
     serializer_class = UserSerializer
 
     def get_object(self):
-        if not self.request.user.is_authenticated():
+        if not self.request.user.is_authenticated:
             raise NotAuthenticated()
         return self.request.user
 
