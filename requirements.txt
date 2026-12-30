@@ -1,6 +1,7 @@
-Django==5.2.20
+Django==6.1.4
+# 3.11 cannot be migrated on MySQL: its migration 0013 indexes a TEXT column (yourlabs/django-cities-light#310)
 django-cities-light==3.10.2
-django-cors-headers==4.8.0
-djangorestframework==3.18.2
-mysqlclient==2.2.7
-requests==2.33.0
+django-cors-headers==4.9.0
+djangorestframework==3.18.3
+mysqlclient==2.3.2
+requests==2.34.2

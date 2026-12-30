@@ -1,7 +1,7 @@
 # recommender-system-backend
 Back-end para una sistema de aplicación web dirigido a establecer recomendaciones turísticas a grupos.
 
-La versión recomendada de MySQL Server es la 5.7, dado que las siguientes todavía no tienen compatibilidad con el stack de tecnologías.
+Se requiere MySQL Server 8.4 o superior, la versión mínima compatible con Django 6.1.
 
 Crear los archivos de migración después de realizar cambios en los modelos:
 - python manage.py makemigrations
